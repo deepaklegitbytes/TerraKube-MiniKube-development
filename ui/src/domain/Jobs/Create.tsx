@@ -154,11 +154,6 @@ export const CreateJob = ({ changeJob }: Props) => {
             >
               <Input />
             </Form.Item>
-            <Form.Item label="Compliance Frameworks">
-              <Button type="default" onClick={() => message.info('SOC2, ISO 27001:2013, HITRUST, CIS, HIPAA, CMMC')}>
-                List Compliance Frameworks
-              </Button>
-            </Form.Item>
           </Form>
         </Space>
       </Modal>
