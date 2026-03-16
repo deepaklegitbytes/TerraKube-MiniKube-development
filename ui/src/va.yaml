@@ -3,7 +3,7 @@
       nginx.ingress.kubernetes.io/use-regex: "true"
   api:
     enabled: true
-    domain: "api.legitsigma.com"
+    domain: "api-codeops.symetri.io
     path: "/"
     pathType: "Prefix"
     tlsSecretName: mkcert
@@ -13,7 +13,7 @@
       nginx.ingress.kubernetes.io/proxy-set-headers: "terrakube/custom-headers"
   registry:
     enabled: true
-    domain: "reg.legitsigma.com"
+    domain: "reg.symetri.io"
     path: "/"
     pathType: "Prefix"
     tlsSecretName: mkcert
